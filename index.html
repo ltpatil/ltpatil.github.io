@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lomesh Patil | Full-Stack Developer & AI Engineer | Pune</title>
+  <meta name="description" content="Lomesh Patil - full-stack developer and AI engineer. M.Tech (AI) at IIIT Pune.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="main">
+    <div>
+      <section class="mb-6">
+        <h1 class="header">
+          <span>Hey, I'm Lomesh</span>
+          <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"></circle>
+              <line x1="12" y1="1" x2="12" y2="3"></line>
+              <line x1="12" y1="21" x2="12" y2="23"></line>
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+              <line x1="1" y1="12" x2="3" y2="12"></line>
+              <line x1="21" y1="12" x2="23" y2="12"></line>
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+            </svg>
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </button>
+        </h1>
+
+        <p class="intro-text">
+          Full-stack developer and AI engineer based in Pune. Pursuing M.Tech (AI) at
+          <a href="https://www.iiitp.ac.in/" target="_blank" rel="noopener noreferrer" class="inline-link">IIIT Pune</a>.
+          I build scalable systems and compete in competitive programming.
+        </p>
+
+        <hr class="divider">
+
+        <div id="skills-section"></div>
+        <div class="social-icons" id="social-icons"></div>
+      </section>
+
+      <div class="tabs">
+        <div class="tabs-list">
+          <button class="tab-trigger active" data-tab="projects">Projects</button>
+          <button class="tab-trigger" data-tab="experience">Experience</button>
+          <button class="tab-trigger" data-tab="education">Education</button>
+        </div>
+
+        <div class="tab-content active" id="tab-projects">
+          <section class="mb-12">
+            <ul class="item-list" id="projects-list"></ul>
+          </section>
+        </div>
+        <div class="tab-content" id="tab-experience">
+          <section class="mb-12">
+            <ul class="item-list" id="experience-list"></ul>
+          </section>
+        </div>
+        <div class="tab-content" id="tab-education">
+          <section class="mb-12">
+            <ul class="item-list" id="education-list"></ul>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div id="footer-domain"></div>
+      <div>Inspired by <a href="https://github.com/ahmetskilinc/www" target="_blank" rel="noopener noreferrer" class="inline-link">Ahmet</a></div>
+    </footer>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
